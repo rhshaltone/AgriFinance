@@ -1,0 +1,25 @@
+{
+  "userId": "test-firebase-uid-123",
+  "firstName": "John",
+  "lastName": "Kamau",
+  "email": "john.kamau@example.com",
+  "phoneNumber": "+254712345678",
+  "nationalId": "12345678",
+  "dateOfBirth": "1985-05-15",
+  "gender": "male",
+  "county": "Nakuru",
+  "subCounty": "Nakuru East",
+  "ward": "Flamingo",
+  "village": "Lanet",
+  "farmSize": 5,
+  "farmDetails": {
+    "farmSize": 5,
+    "ownershipType": "owned",
+    "coordinates": {
+      "latitude": -0.3031,
+      "longitude": 36.0800
+    },
+    "mainCrops": ["maize", "beans", "potatoes"],
+    "irrigationType": "rain-fed"
+  }
+}

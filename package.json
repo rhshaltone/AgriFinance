@@ -1,0 +1,12 @@
+{
+  "name": "agrifinance",
+  "version": "1.0.0",
+  "description": "AI-powered agricultural data and finance platform connecting Kenyan farmers with SACCOs, banks, and agro-partners.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

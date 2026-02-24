@@ -1,0 +1,96 @@
+{
+  "features": [
+    "farm_size",
+    "crop_diversity",
+    "average_yield",
+    "total_loans",
+    "repaid_loans",
+    "repayment_rate",
+    "transaction_count",
+    "training_count",
+    "advisory_compliance",
+    "account_age_months",
+    "loan_defaults",
+    "ndvi",
+    "market_price_index",
+    "demand_score",
+    "sacco_member",
+    "is_verified",
+    "region_encoded",
+    "crop_type_encoded"
+  ],
+  "feature_importance": [
+    {
+      "feature": "loan_defaults",
+      "importance": 0.3233542850393761
+    },
+    {
+      "feature": "average_yield",
+      "importance": 0.28790598211590257
+    },
+    {
+      "feature": "repayment_rate",
+      "importance": 0.08234369349184831
+    },
+    {
+      "feature": "sacco_member",
+      "importance": 0.045596672548081106
+    },
+    {
+      "feature": "ndvi",
+      "importance": 0.04336449387573308
+    },
+    {
+      "feature": "advisory_compliance",
+      "importance": 0.038882699793924204
+    },
+    {
+      "feature": "is_verified",
+      "importance": 0.034274619118333564
+    },
+    {
+      "feature": "farm_size",
+      "importance": 0.03065885981221071
+    },
+    {
+      "feature": "account_age_months",
+      "importance": 0.02241280141859091
+    },
+    {
+      "feature": "market_price_index",
+      "importance": 0.02189831845839599
+    },
+    {
+      "feature": "transaction_count",
+      "importance": 0.01597201462169515
+    },
+    {
+      "feature": "training_count",
+      "importance": 0.01575143308780009
+    },
+    {
+      "feature": "region_encoded",
+      "importance": 0.00902508673864336
+    },
+    {
+      "feature": "crop_diversity",
+      "importance": 0.008763719776381981
+    },
+    {
+      "feature": "demand_score",
+      "importance": 0.005198941347582909
+    },
+    {
+      "feature": "total_loans",
+      "importance": 0.005045633026179878
+    },
+    {
+      "feature": "crop_type_encoded",
+      "importance": 0.004779933303000859
+    },
+    {
+      "feature": "repaid_loans",
+      "importance": 0.004770812426319469
+    }
+  ]
+}

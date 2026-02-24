@@ -1,0 +1,28 @@
+{
+  "numeric_features": [
+    "farm_size",
+    "crop_diversity",
+    "average_yield",
+    "total_loans",
+    "repaid_loans",
+    "repayment_rate",
+    "transaction_count",
+    "training_count",
+    "advisory_compliance",
+    "account_age_months",
+    "loan_defaults",
+    "ndvi",
+    "market_price_index",
+    "demand_score"
+  ],
+  "binary_features": [
+    "sacco_member",
+    "is_verified"
+  ],
+  "categorical_features": [
+    "region",
+    "crop_type"
+  ],
+  "target": "credit_score",
+  "target_categories": "risk_category"
+}

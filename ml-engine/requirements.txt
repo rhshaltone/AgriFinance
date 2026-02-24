@@ -1,0 +1,73 @@
+# Core ML Libraries
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+xgboost==1.7.6
+catboost==1.2
+
+# Deep Learning (optional for advanced models)
+tensorflow==2.13.0
+torch==2.0.1
+
+# Model Explainability
+shap==0.42.1
+lime==0.2.0.1
+
+# Fraud Detection
+pyod==1.1.0
+isolation-forest==0.1.0
+
+# Geospatial Analysis
+geopandas==0.13.2
+shapely==2.0.1
+rasterio==1.3.8
+folium==0.14.0
+
+# Remote Sensing & Satellite Data
+earthengine-api==0.1.361
+sentinelhub==3.9.0
+
+# API & Web Framework
+fastapi==0.100.0
+uvicorn==0.23.1
+pydantic==2.1.1
+
+# Data Pipeline
+apache-airflow==2.6.3
+prefect==2.11.0
+
+# Database
+psycopg2-binary==2.9.6
+sqlalchemy==2.0.19
+pymongo==4.4.1
+
+# Mobile Data Collection
+kobo-connect==0.1.0
+
+# MLOps & Experiment Tracking
+mlflow==2.5.0
+feast==0.32.0
+dvc==3.15.0
+
+# Visualization
+matplotlib==3.7.2
+seaborn==0.12.2
+plotly==5.15.0
+
+# Utilities
+requests==2.31.0
+python-dotenv==1.0.0
+pyyaml==6.0
+joblib==1.3.1
+tqdm==4.65.0
+
+# Testing
+pytest==7.4.0
+pytest-cov==4.1.0
+
+# Telco/Mobile Money APIs
+mpesa-python==1.0.0
+
+# Weather Data
+meteostat==1.6.5
+openweathermap-python==0.1.0
